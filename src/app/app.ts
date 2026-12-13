@@ -9,4 +9,10 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('ng-ssr');
+
+  protected readonly text = signal('');
+
+  protected addText() {
+    this.text.set(this.text() + 'Testo aggiunto!');
+  }
 }
